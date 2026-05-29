@@ -1,0 +1,278 @@
+/* =========================================================
+   G‑SEC CONSULTING — STYLESHEET
+   Clean Scandinavian layout, no pop‑ups
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   GLOBAL COLORS & BASE
+--------------------------------------------------------- */
+body {
+  background: #e6d5b8; /* desert tan */
+  color: #000000;      /* black text */
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+a {
+  color: #1e3a8a;
+  text-decoration: none;
+}
+
+/* ---------------------------------------------------------
+   HEADER + NAVIGATION + HAMBURGER
+--------------------------------------------------------- */
+header {
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0.65),
+    rgba(255,255,255,0.35)
+  );
+  backdrop-filter: blur(6px);
+  border-bottom: 2px solid #ffffff;
+  box-shadow: 0 0 0 2px #1e3a8a inset;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  position: relative;
+}
+
+/* LOGO */
+.logo-img {
+  height: 120px; /* adjust to 112px or 108px for slimmer look */
+  width: auto;
+  border: 1px solid #ffffff;
+  box-shadow: 0 0 0 2px #1e3a8a;
+  border-radius: 4px;
+  transition: 0.25s ease;
+}
+
+.logo-img:hover {
+  box-shadow: 0 0 8px rgba(30,58,138,0.8), 0 0 4px #ffffff inset;
+  transform: scale(1.03);
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  gap: 1.2rem;
+}
+
+.nav-links a {
+  position: relative;
+  padding-bottom: 0.2rem;
+  color: #000;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: #1e3a8a;
+  transition: width 0.25s ease-out;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #000;
+}
+
+@media (max-width: 750px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: rgba(255,255,255,0.9);
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ffffff;
+    box-shadow: 0 0 0 2px #1e3a8a inset;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+}
+
+/* ---------------------------------------------------------
+   HERO SECTION
+--------------------------------------------------------- */
+.hero {
+  padding: 3rem 0;
+}
+
+.hero-inner {
+  background: rgba(255,255,255,0.75);
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid #ffffff;
+  box-shadow: 0 0 0 2px #1e3a8a;
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  border: 1px solid #000;
+  background: transparent;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.25s ease;
+  display: inline-block;
+}
+
+.btn:hover {
+  background: rgba(0,0,0,0.1);
+}
+
+.btn-primary {
+  background: #1e3a8a;
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #274bbf;
+}
+
+/* ---------------------------------------------------------
+   MODULE GRID + HOVER EFFECTS
+--------------------------------------------------------- */
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 600px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.service-card {
+  background: rgba(255,255,255,0.7);
+  padding: 1.5rem;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+}
+
+/* Picture hover glow only (no pop-up) */
+.service-card img {
+  transition: 0.25s ease;
+}
+
+.service-card img:hover {
+  box-shadow: 0 0 12px rgba(30,58,138,0.8);
+  transform: scale(1.03);
+  cursor: pointer;
+}
+
+/* ---------------------------------------------------------
+   CONTACT FORM
+--------------------------------------------------------- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  max-width: 500px;
+}
+
+input, textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* ---------------------------------------------------------
+   FLOATING BACK TO TOP BUTTON
+--------------------------------------------------------- */
+#backToTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #1e3a8a;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  padding: 10px 14px;
+  border-radius: 50%;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0 8px rgba(0,0,0,0.3);
+  transition: 0.25s ease;
+  z-index: 999;
+}
+
+#backToTop:hover {
+  background: #274bbf;
+  box-shadow: 0 0 12px rgba(30,58,138,0.8);
+  transform: scale(1.1);
+}
+
+/* ---------------------------------------------------------
+   FOOTER
+--------------------------------------------------------- */
+footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+  border-top: 1px solid #ffffff;
+  box-shadow: 0 0 0 2px #1e3a8a inset;
+  background: rgba(255,255,255,0.4);
+}
+body {
+  background: #e6d5b8 url('images/gsec-shield-watermark.png') no-repeat center center fixed;
+  background-size: 420px;
+}

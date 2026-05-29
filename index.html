@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>G‑Sec Consulting – Professional Security Training</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- SEO -->
+  <meta name="description" content="Professional security guard training in Vaasa, Finland. JV-kurssi, use-of-force, OC, TKP, recertification, and licence renewal courses.">
+  <meta name="keywords" content="security guard training, JV-kurssi, voimankäyttö, OC, TKP, järjestyksenvalvoja, Vaasa, Finland">
+  <meta name="author" content="G-Sec Consulting">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<header>
+  <div class="container nav">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <img src="images/G-SecLogo.png" alt="G-Sec Consulting" class="logo-img">
+    </div>
+
+    <!-- HAMBURGER -->
+    <button class="hamburger" id="hamburgerBtn">☰</button>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-links" id="navMenu">
+      <a href="#hero">Home</a>
+      <a href="#modules">Training</a>
+      <a href="images/G-Sec Sales Pitch.pptx" target="_blank">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <h1 class="hero-title">G‑Sec Consulting</h1>
+        <p>Knowledge. Confidence. Security.</p>
+        <p>Professional security guard training for festivals, bars, and live events.</p>
+
+        <a href="#modules" class="btn btn-primary">View Courses</a>
+        <a href="#contact" class="btn">Book Training</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING MODULES -->
+  <section id="modules">
+    <div class="container">
+      <h2>Training Modules</h2>
+
+      <div class="services-grid">
+
+        <!-- MODULE 1 -->
+        <div class="service-card" id="module1">
+          <img src="images/1JVPK.jpg" alt="Basic Training">
+          <h3>Basic Training (JV‑Kurssi)</h3>
+          <p>The foundation for all security work.</p>
+          <div class="service-meta">40 lessons</div>
+          <a href="modules-info.html#module1" class="btn">Learn more</a>
+        </div>
+
+        <!-- MODULE 2 -->
+        <div class="service-card" id="module2">
+          <img src="images/2JVKR.jpg" alt="FVP">
+          <h3>Use‑of‑Force: Entry Level (FVP)</h3>
+          <p>Introduction to lawful use of force.</p>
+          <div class="service-meta">6 lessons</div>
+          <a href="modules-info.html#module2" class="btn">Learn more</a>
+        </div>
+
+        <!-- MODULE 3 -->
+        <div class="service-card" id="module3">
+          <img src="images/3JVOC.jpg" alt="OC Spray">
+          <h3>Pepper Spray (OC)</h3>
+          <p>Safe and lawful use of OC spray.</p>
+          <div class="service-meta">5 lessons</div>
+          <a href="modules-info.html#module3" class="btn">Learn more</a>
+        </div>
+
+        <!-- MODULE 4 -->
+        <div class="service-card" id="module4">
+          <img src="images/4JCTKP.jpg" alt="TKP Baton">
+          <h3>Expanding Baton (TKP)</h3>
+          <p>Practical baton training.</p>
+          <div class="service-meta">5 lessons</div>
+          <a href="modules-info.html#module4" class="btn">Learn more</a>
+        </div>
+
+        <!-- MODULE 5 -->
+        <div class="service-card" id="module5">
+          <img src="images/5JVVKFULL.jpg" alt="Additional Training">
+          <h3>Additional Use‑of‑Force Training</h3>
+          <p>Advanced scenario‑based training.</p>
+          <div class="service-meta">16 lessons</div>
+          <a href="modules-info.html#module5" class="btn">Learn more</a>
+        </div>
+
+        <!-- MODULE 6 -->
+        <div class="service-card" id="module6">
+          <img src="images/5JVVKFULL.jpg" alt="Recertification">
+          <h3>Annual Recertification for use of force equipment</h3>
+          <p>Yearly recertification for guards.</p>
+          <div class="service-meta">8 lessons</div>
+          <a href="modules-info.html#module6" class="btn">Learn more</a>
+        </div>
+
+        <!-- MODULE 7 -->
+        <div class="service-card" id="module7">
+          <img src="images/1JVPK.jpg" alt="Licence Renewal">
+          <h3>Security Guard Licence Renewal</h3>
+          <p>Mandatory renewal every five years.</p>
+          <div class="service-meta">8 lessons</div>
+          <a href="modules-info.html#module7" class="btn">Learn more</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <div class="container">
+      <h2>Contact & Booking</h2>
+
+      <form action="success.html" method="GET">
+        <label>Name</label>
+        <input type="text" placeholder="Your name">
+
+        <label>Email</label>
+        <input type="email" placeholder="you@example.com">
+
+        <label>Message</label>
+        <textarea placeholder="Tell us your training needs"></textarea>
+
+        <button class="btn btn-primary" type="submit">Send message</button>
+      </form>
+
+      <p><strong>Direct Contact</strong><br>
+      Phone: +345 858 9294<br>
+      Email: info@g-sec.fi<br>
+      Vaasa, Finland</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    © 2026 G‑Sec Consulting — Vaasa, Finland
+  </div>
+</footer>
+
+<!-- FLOATING BACK TO TOP BUTTON -->
+<button id="backToTop">↑</button>
+
+<!-- JAVASCRIPT -->
+<script>
+  const hamburgerBtn = document.getElementById("hamburgerBtn");
+  const navMenu = document.getElementById("navMenu");
+
+  hamburgerBtn.addEventListener("click", () => {
+    navMenu.classList.toggle("open");
+  });
+
+  document.querySelectorAll("#navMenu a").forEach(link => {
+    link.addEventListener("click", () => {
+      navMenu.classList.remove("open");
+    });
+  });
+
+  document.getElementById("backToTop").addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+</script>
+
+</body>
+</html>
